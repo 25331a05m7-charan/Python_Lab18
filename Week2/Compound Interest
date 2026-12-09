@@ -1,0 +1,8 @@
+
+principal = float(input("Enter principal amount: "))
+rate = float(input("Enter rate: "))
+time = float(input("Enter time: "))
+
+ci = p * (1 + r/100) ** t - p
+
+print("Compound Interest =", ci)
