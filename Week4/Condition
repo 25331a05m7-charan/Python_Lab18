@@ -1,0 +1,18 @@
+a=float(input("Enter a:"))
+b=float(input("Enter b:"))
+
+if a>b:
+    print("a is greater")
+    if a>0:
+        print("a is positive")
+    else:
+        print("a is negative")
+elif b>a:
+    print("b is greater")
+    if b>0:
+        print("b is positive")
+    else:
+        print("b is negative")
+else:
+    print("a and b are equal")
+  
